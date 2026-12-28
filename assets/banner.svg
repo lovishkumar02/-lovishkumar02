@@ -1,0 +1,67 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#01151e"/>
+      <stop offset="100%" stop-color="#000a0f"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity=".16"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <circle cx="1040" cy="130" r="230" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#9fb3c0" opacity=".16">
+    <ellipse cx="1000" cy="150" rx="270" ry="85" transform="rotate(-24 1000 150)"/>
+    <ellipse cx="1000" cy="150" rx="220" ry="125" transform="rotate(28 1000 150)"/>
+    <path d="M800 280 Q1000 20 1190 90"/>
+  </g>
+
+  <g fill="#f4f7fa" opacity=".65">
+    <circle cx="880" cy="65" r="1.5"/>
+    <circle cx="1100" cy="55" r="2"/>
+    <circle cx="1150" cy="230" r="1.5"/>
+    <circle cx="760" cy="235" r="1"/>
+    <circle cx="680" cy="65" r="1"/>
+    <circle cx="1040" cy="270" r="1.5"/>
+  </g>
+
+  <g transform="translate(950 130)">
+    <circle r="75" fill="#2dd4bf" opacity=".035"/>
+    <circle r="48" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity=".6"/>
+    <circle r="30" fill="#12313a" stroke="#2dd4bf" stroke-opacity=".6"/>
+    <ellipse rx="75" ry="19" fill="none" stroke="url(#accent)" stroke-width="3" transform="rotate(-24)"/>
+    <circle cx="-5" cy="-5" r="3" fill="#f4f7fa"/>
+  </g>
+
+  <text x="75" y="65" fill="#2dd4bf"
+        font-family="monospace" font-size="13"
+        letter-spacing="4">✦ MISSION CONTROL / 001</text>
+
+  <text x="72" y="157" fill="#f4f7fa"
+        font-family="Arial, sans-serif" font-size="65"
+        font-weight="bold" letter-spacing="2">LOVISH KUMAR</text>
+
+  <text x="76" y="195" fill="#9fb3c0"
+        font-family="monospace" font-size="17"
+        letter-spacing="2">ENGINEER. DATA EXPLORER. SPEAKER.</text>
+
+  <rect x="76" y="222" width="240" height="3" rx="2" fill="url(#accent)"/>
+
+  <text x="76" y="258" fill="#9fb3c0"
+        font-family="Arial, sans-serif" font-size="15">
+    Building technology with purpose.
+  </text>
+
+  <text x="1120" y="292" text-anchor="end"
+        fill="#607782" font-family="monospace" font-size="11"
+        letter-spacing="2">EXPLORE · BUILD · IMPACT</text>
+</svg>
